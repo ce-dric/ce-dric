@@ -8,6 +8,7 @@
 ### Merged Pull Requests
 
 <!--START_SECTION:merged-prs-->
+- 🎉 [Park the hidden cursor on the input caret so IME preedit lands there](https://github.com/microsoft/intelligent-terminal/pull/1478) — `microsoft/intelligent-terminal`
 - 🎉 [Add OBB-PBD (Remote Sensing 2026) to Remote Sensing Visual Grounding](https://github.com/linhuixiao/Awesome-Visual-Grounding/pull/18) — `linhuixiao/Awesome-Visual-Grounding`
 - 🎉 [fix(desktop): memoize statusbar render-contributions so state survives re-renders](https://github.com/NousResearch/hermes-agent/pull/92137) — `NousResearch/hermes-agent`
 - 🎉 [Add configurable Discord status reactions](https://github.com/Crokily/pi-discord-gateway/pull/20) — `Crokily/pi-discord-gateway`
